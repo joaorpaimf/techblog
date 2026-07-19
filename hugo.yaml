@@ -30,7 +30,7 @@ menu:
         type: search
     - name: linkedin
       weight: 3
-      url: "https://www.linkedin.com"
+      url: "https://www.linkedin.com/in/jo%C3%A3o-ricardo-paim-668082397"
       params:
         icon: linkedin
 
