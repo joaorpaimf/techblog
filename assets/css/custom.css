@@ -1,0 +1,7 @@
+.content a {
+  color: #000000; 
+}
+
+.content a:is(html[class~="dark"] *) {
+  color: #ffffff; 
+}
